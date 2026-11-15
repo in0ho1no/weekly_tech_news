@@ -8,7 +8,7 @@ export_on_save:
   html: true
 ---
 
-# Localハーネスは終わる。必要なら移行を
+# Localハーネスは終わる。必要なら移行を【GitHub Copilot】
 
 :::warning
 業務でのAI利用は各所属のルールに従ってください。
@@ -110,9 +110,9 @@ VS Code Docs「Migrate customizations to the Copilot harness」
 
 ## 種類ごとの注意点
 
-### MCPサーバー
+### MCPサーバ
 
-移行すると、MCPサーバーの設定ファイルの場所が変わります。  
+移行すると、MCPサーバの設定ファイルの場所が変わります。  
 
 | 移行前 | 移行後 |
 | --- | --- |
