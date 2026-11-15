@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" font-family="'Hiragino Sans','Yu Gothic UI','Meiryo','Noto Sans CJK JP',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="760" height="260" fill="#ffffff"/>
+
+  <!-- 1 確かめる手段 -->
+  <rect x="20" y="60" width="200" height="110" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="120" y="88" text-anchor="middle" font-size="13" fill="#475569">1</text>
+  <text x="120" y="114" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">結果を確かめる手段</text>
+  <text x="120" y="140" text-anchor="middle" font-size="12" fill="#475569">テスト・ビルドなど</text>
+
+  <!-- 2 段階を1つ上げる -->
+  <rect x="280" y="60" width="200" height="110" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="380" y="88" text-anchor="middle" font-size="13" fill="#475569">2</text>
+  <text x="380" y="114" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">エフォートを1段上げる</text>
+  <text x="380" y="140" text-anchor="middle" font-size="12" fill="#475569">同じモデルのまま</text>
+
+  <!-- 3 上位モデル -->
+  <rect x="540" y="60" width="200" height="110" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="640" y="88" text-anchor="middle" font-size="13" fill="#475569">3</text>
+  <text x="640" y="114" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">上位のモデルへ移す</text>
+  <text x="640" y="140" text-anchor="middle" font-size="12" fill="#475569">低めの段階から始める</text>
+
+  <!-- 矢印 -->
+  <line x1="220" y1="115" x2="276" y2="115" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="115" x2="536" y2="115" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 注記 -->
+  <text x="380" y="216" text-anchor="middle" font-size="12" fill="#475569">各段階のあとで結果を確かめ、目的に合えばそこで止めてもよい</text>
+</svg>
