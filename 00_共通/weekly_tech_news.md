@@ -413,6 +413,53 @@ export_on_save:
 - ステータス: 共有済み
 - 共有日: 26/11/09
 
+### 書かずに選ぶAI
+
+- 元記事:
+  - <https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/>
+  - <https://openai.com/ja-JP/index/decisions-api/>
+  - <https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/>
+  - <https://hightouch.com/blog/llm-judges-identity-resolution>
+- 関連記事:
+  - [生成AIだけがAIだと思い込む企業のリスク（＠IT）](https://atmarkit.itmedia.co.jp/ait/articles/2611/13/news002.html)
+  - [判断特化型AIが急成長（窓の杜）](https://forest.watch.impress.co.jp/docs/serial/yaaiwatch/2154854.html)
+- 検討日: 26/11/14
+- ステータス: 共有済み
+- 共有日: 2026/11/16
+
+### Localハーネスは終わる。必要なら移行を【GitHub Copilot】
+
+- 元記事:
+  - <https://code.visualstudio.com/updates/v1_146>
+  - <https://code.visualstudio.com/docs/agents/run/move-to-copilot>
+  - <https://code.visualstudio.com/docs/agent-customization/migrate-customizations>
+- 関連記事:
+  - [Qiita：Local harnessは2027年2月に削除](https://qiita.com/shahin0809/items/ccb8a8ddf11d6cb4113d)
+  - [関連issue](https://github.com/microsoft/vscode/issues/347616)
+- 検討日: 26/11/14
+- ステータス: 共有済み
+- 共有日: 2026/11/16
+
+### モデルを変える前に、エフォートを変える
+
+- 元記事:
+  - <https://claude.dev/blog/which-claude-model-should-you-build-with/>
+  - <https://code.claude.com/docs/en/changelog>
+- 関連記事:
+  - [「Fable 5.2」の用途は？ Claudeモデルの選び方（ITmedia AI＋）](https://www.itmedia.co.jp/aiplus/article/2611/10/2000003061/)
+- 検討日: 26/11/15
+- ステータス: 共有済み
+- 共有日: 2026/11/16
+
+### Grok Bot / Muse / dots
+
+- 元記事:
+  - <https://www.businessinsider.jp/article/2610-grok-bot-ai-agents-daily/>
+- 検討日: 26/11/13
+- ステータス: 没
+- 共有日: 未共有
+- 没理由: 10/05「答えるAIから、任されるAIへ」と近い。
+
 ### ほめられても、けなされても
 
 - 元記事:
