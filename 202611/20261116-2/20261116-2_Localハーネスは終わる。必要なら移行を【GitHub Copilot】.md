@@ -8,7 +8,7 @@ export_on_save:
   html: true
 ---
 
-# Localハーネスは終わる。必要なら移行を
+# Localハーネスは終わる。必要なら移行を【GitHub Copilot】
 
 :::warning
 業務でのAI利用は各所属のルールに従ってください。
