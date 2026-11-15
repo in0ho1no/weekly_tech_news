@@ -135,7 +135,7 @@ GitHub Docs「About GitHub Copilot Fusion」
 2. モデル名の横の「>」を選び、モデルの設定を開く。
 3. 「思考レベル」から段階を選ぶ。
 
-![alt text](img/image-3.png)
+![モデルの設定画面。思考レベルの段階と、Pricing detailsでトークンあたりのクレジットを確認できる](img/ghcopilot-picker.png)
 
 選んだ段階は、チャット入力欄のモデル名の横に「中・272K」のように表示されます。  
 設定はセッションごとに保たれ、以前のセッションを開き直してもそのときの段階のままです。  
