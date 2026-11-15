@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="Meiryo, 'Yu Gothic UI', 'Hiragino Sans', 'Noto Sans CJK JP', sans-serif">
+  <rect width="820" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666"/>
+    </marker>
+  </defs>
+
+  <!-- 入力 -->
+  <rect x="160" y="20" width="500" height="78" rx="8" fill="#f2f6fb" stroke="#3b6ea8"/>
+  <text x="410" y="48" text-anchor="middle" font-size="14" fill="#1f4e85">届いた問い合わせ：「先月の請求額が二重になっています」</text>
+  <text x="410" y="76" text-anchor="middle" font-size="13" fill="#555">選択肢：「請求」「不具合」「その他」</text>
+
+  <!-- 矢印 -->
+  <line x1="300" y1="98" x2="215" y2="140" stroke="#666" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="520" y1="98" x2="605" y2="140" stroke="#666" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 左：文章で答えるAI -->
+  <text x="210" y="168" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e85">文章で答えるAI</text>
+  <rect x="30" y="182" width="360" height="150" rx="8" fill="#ffffff" stroke="#3b6ea8"/>
+  <text x="50" y="212" font-size="13" fill="#333">この問い合わせは「請求」に当たると</text>
+  <text x="50" y="236" font-size="13" fill="#333">考えられます。請求額が重複している</text>
+  <text x="50" y="260" font-size="13" fill="#333">という内容で、システムの不具合では</text>
+  <text x="50" y="284" font-size="13" fill="#333">なく請求処理に関する問い合わせと</text>
+  <text x="50" y="308" font-size="13" fill="#333">判断できるためです。……</text>
+
+  <text x="210" y="364" text-anchor="middle" font-size="12" fill="#555">答えを先頭から順に書く</text>
+  <text x="210" y="386" text-anchor="middle" font-size="12" fill="#555">書く量が増えるほど時間と料金がかかる</text>
+  <text x="210" y="408" text-anchor="middle" font-size="12" fill="#555">どれを選んだかは文章から読み取る</text>
+
+  <!-- 右：判断特化型AI -->
+  <text x="610" y="168" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e85">判断特化型AI</text>
+  <rect x="430" y="182" width="360" height="150" rx="8" fill="#ffffff" stroke="#3b6ea8"/>
+
+  <text x="450" y="223" font-size="13" fill="#333">請求</text>
+  <rect x="520" y="210" width="190" height="18" rx="3" fill="#3b6ea8"/>
+  <text x="722" y="223" font-size="13" fill="#333">0.92</text>
+
+  <text x="450" y="263" font-size="13" fill="#333">不具合</text>
+  <rect x="520" y="250" width="12" height="18" rx="3" fill="#8fb0d6"/>
+  <text x="722" y="263" font-size="13" fill="#333">0.06</text>
+
+  <text x="450" y="303" font-size="13" fill="#333">その他</text>
+  <rect x="520" y="290" width="4" height="18" rx="2" fill="#8fb0d6"/>
+  <text x="722" y="303" font-size="13" fill="#333">0.02</text>
+
+  <text x="610" y="364" text-anchor="middle" font-size="12" fill="#555">選択肢をまとめて一度に評価する</text>
+  <text x="610" y="386" text-anchor="middle" font-size="12" fill="#555">文章を書かない分、速く料金も抑えられる</text>
+  <text x="610" y="408" text-anchor="middle" font-size="12" fill="#555">最も高いものをそのまま選べる</text>
+
+  <text x="790" y="452" text-anchor="end" font-size="11" fill="#888">※文章・数値は説明用の例</text>
+</svg>
