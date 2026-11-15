@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" font-family="Meiryo, 'Yu Gothic UI', 'Hiragino Sans', 'Noto Sans CJK JP', sans-serif">
+  <rect width="820" height="340" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666"/>
+    </marker>
+  </defs>
+
+  <!-- 判断特化型AI -->
+  <rect x="30" y="125" width="180" height="90" rx="8" fill="#3b6ea8" stroke="#3b6ea8"/>
+  <text x="120" y="164" text-anchor="middle" font-size="15" fill="#ffffff">判断特化型AI</text>
+  <text x="120" y="190" text-anchor="middle" font-size="12" fill="#ffffff">確率・信頼度を返す</text>
+
+  <line x1="210" y1="170" x2="262" y2="170" stroke="#666" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 分岐 -->
+  <polygon points="350,110 435,170 350,230 265,170" fill="#f2f6fb" stroke="#3b6ea8"/>
+  <text x="350" y="166" text-anchor="middle" font-size="13" fill="#1f4e85">判断の</text>
+  <text x="350" y="186" text-anchor="middle" font-size="13" fill="#1f4e85">確かさは？</text>
+
+  <!-- 上：確か -->
+  <polyline points="350,110 350,70 520,70" fill="none" stroke="#666" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="440" y="60" text-anchor="middle" font-size="12" fill="#333">確か</text>
+  <rect x="528" y="35" width="262" height="70" rx="8" fill="#ffffff" stroke="#3b6ea8"/>
+  <text x="659" y="66" text-anchor="middle" font-size="14" fill="#1f4e85">そのまま採用</text>
+  <text x="659" y="88" text-anchor="middle" font-size="12" fill="#555">速く、料金も抑えられる</text>
+
+  <!-- 下：迷いがある -->
+  <polyline points="350,230 350,270 520,270" fill="none" stroke="#666" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="440" y="260" text-anchor="middle" font-size="12" fill="#333">迷いがある</text>
+  <rect x="528" y="235" width="262" height="70" rx="8" fill="#ffffff" stroke="#3b6ea8" stroke-dasharray="6 4"/>
+  <text x="659" y="264" text-anchor="middle" font-size="14" fill="#1f4e85">別の手段に回す</text>
+  <text x="659" y="287" text-anchor="middle" font-size="12" fill="#555">文章で答える高性能なAI／人の確認</text>
+
+  <!-- 注記 -->
+  <text x="659" y="150" text-anchor="middle" font-size="12" fill="#555">信頼度スコアが当てになる</text>
+  <text x="659" y="172" text-anchor="middle" font-size="12" fill="#555">場合に成り立つ組み合わせ方</text>
+</svg>
