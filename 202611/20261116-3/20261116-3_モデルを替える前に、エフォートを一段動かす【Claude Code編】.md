@@ -74,7 +74,7 @@ Claude Code Docs「Model configuration」（既定値とエフォートの段階
 
 モデルが期待どおりに動かないとき、先ほどのブログ記事が示す対処の順番は次のとおりです。  
 
-1. 結果の正しさをモデル自身が確かめられる仕組みがあるか確認する。テストが通るか、ビルドが通るといった手段が例になる。
+1. 結果の正しさをモデル自身が確かめられる仕組みがあるか確認する。テストが通るか、ビルドが通るかといった手段が例になる。
 2. エフォートを1段上げる。
 3. それでも足りなければ上位のモデルへ移す。その際は、前のモデルで使ったエフォートより低い段階から始める。
 
@@ -95,11 +95,11 @@ Claude Code Docs「Model configuration」（既定値とエフォートの段階
 
 段階は、`/effort`で開くエフォートのスライダーか`/model`のモデル選択画面で、左右キーを使って調整します。  
 
-![alt text](img/image-2.png)
+![モデル選択画面でのエフォート選択](img/cc-model-effort.png)
 
 スライダーの画面には、mediumを基準にした目安のコストも表示される仕組みです。  
 
-![alt text](img/image.png)
+![エフォートのスライダー](img/cc-effort-level.png)
 
 効く範囲によって、次の3つを使い分けます。  
 
@@ -111,7 +111,7 @@ Claude Code Docs「Model configuration」（既定値とエフォートの段階
 
 `ultrathink`は入力すると文字色が変わり、その依頼だけ深く考える旨の表示が出ますが、セッションの設定自体は変わりません。  
 
-![alt text](img/image-1.png)
+![ultrathinkは文字色が変わる](img/cc-ultrathink.png)
 
 :::source
 Claude Code Docs「Model configuration」（ultrathinkとセッションの扱い）
