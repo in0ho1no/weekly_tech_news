@@ -460,17 +460,51 @@ export_on_save:
 - 共有日: 未共有
 - 没理由: 10/05「答えるAIから、任されるAIへ」と近い。
 
-### ほめられても、けなされても
+### 入力した言葉は、見えない経路でも外へ出る
 
 - 元記事:
-  - 未定（一次ソース要調査）
-- 検討日: 26/09/13
+  - <https://arxiv.org/abs/2610.37467>
+  - <https://www.itmedia.co.jp/news/article/2611/17/2000003241/>
+- 検討日: 26/11/21
+- ステータス: 共有済み
+- 共有日: 2026/11/23
+
+### 同じモデルでも包む仕組みで変わる
+
+- 元記事:
+  - <https://harnesstax.github.io/>
+  - <https://github.blog/ai-and-ml/github-copilot/evaluating-performance-and-efficiency-of-the-github-copilot-agentic-harness-across-models-and-tasks/>
+  - <https://openai.com/index/trustworthy-third-party-evaluations-foundations/>
+- 関連記事:
+  - <https://code.visualstudio.com/blogs/2026/11/18/copilot-harness>
+  - <https://github.blog/changelog/2026-07-09-openais-gpt-5-6-sol-terra-and-luna-are-now-available-in-github-copilot>
+  - <https://kiro.dev/docs/models/available-models/>
+- 検討日: 26/11/21
+- ステータス: 共有済み
+- 共有日: 2026/11/23
+
+### 足立区の議会答弁AI
+
+- 元記事:
+  - <https://www.itmedia.co.jp/aiplus/article/2611/16/2000003196/>
+- 関連記事:
+  - <https://cloud.google.com/blog/ja/products/gcp/comprehensive-partnership-between-adachi-ward-and-google-cloud>
+- 検討日: 26/11/21
 - ステータス: 検討中
 - 共有日: 未共有
+- メモ: 参照資料を最新に限る、確信がなければ答えない、AIはたたき台までで職員が確認、という基本を行政の業務でも踏襲している事例。  
+6/01「AIは物知りだけど、万能じゃない」と近い着地でもよい。「慎重さを実践できている現場」としての紹介はしない。  
+答弁AIの制約は取材記事のみで、一次ソースは協定締結の発表まで。いつでも扱える題材として保留。
+
+### ほめられても、けなされても
+
+- 元記事: -
+- 検討日: 26/09/13
+- ステータス: 別経路で共有済み
+- 共有日: -
 - メモ: AIの肯定で自己肯定感は上がるが、正確性と引き換えになる場合がある。
   AIはツールであり、使う人を評価する人格を持たない。上辺の肯定に意味はなく、誤りを指摘されてもへこむ必要はない、という着地。
   「強い言葉で詰めることが使う人の振る舞いを変えていく」という論点も扱いたいが、一次ソースが未取得。取れなければその節は落とす。
-  26/09/14「AIはあなたに合わせてくる」と地続きのため、数週空ける。
 
 ## その他雑メモ
 
