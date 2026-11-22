@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" font-family="'Noto Sans JP','Meiryo','Hiragino Sans',sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5f86"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d08a6a"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="300" fill="#ffffff"/>
+
+  <!-- 左領域: 利用者のブラウザ -->
+  <rect x="20" y="20" width="250" height="260" rx="12" fill="#eef5fb" stroke="#7aa7cc" stroke-width="1.5"/>
+  <text x="145" y="48" text-anchor="middle" font-size="15" fill="#2f5f86">利用者のブラウザ</text>
+
+  <!-- ブラウザ内: 見える画面 -->
+  <rect x="38" y="70" width="214" height="76" rx="8" fill="#ffffff" stroke="#7aa7cc" stroke-width="1.5"/>
+  <text x="145" y="102" text-anchor="middle" font-size="14" fill="#222222">表示されたページ</text>
+  <text x="145" y="126" text-anchor="middle" font-size="12" fill="#555555">閲覧・ボタン操作など</text>
+
+  <!-- ブラウザ内: 画面からトラッカーへの記録矢印 -->
+  <line x1="145" y1="148" x2="145" y2="180" stroke="#d08a6a" stroke-width="2" marker-end="url(#arrow-orange)"/>
+  <text x="155" y="169" text-anchor="start" font-size="12" fill="#9a4f2e">情報を記録</text>
+
+  <!-- ブラウザ内: 埋め込まれたトラッカー -->
+  <rect x="38" y="184" width="214" height="82" rx="8" fill="#fdf1ec" stroke="#d08a6a" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="145" y="210" text-anchor="middle" font-size="13" fill="#9a4f2e">埋め込まれたトラッカー</text>
+  <text x="145" y="233" text-anchor="middle" font-size="12" fill="#555555">URL・タイトル・操作を記録</text>
+  <text x="145" y="252" text-anchor="middle" font-size="12" fill="#555555">（画面には見えない）</text>
+
+  <!-- 右上領域: 利用者が意識している通信先 -->
+  <rect x="420" y="20" width="460" height="125" rx="12" fill="#eef5fb" stroke="#7aa7cc" stroke-width="1.5"/>
+  <text x="650" y="44" text-anchor="middle" font-size="15" fill="#2f5f86">利用者が意識している通信先</text>
+  <rect x="445" y="58" width="410" height="74" rx="8" fill="#ffffff" stroke="#7aa7cc" stroke-width="1.5"/>
+  <text x="650" y="88" text-anchor="middle" font-size="14" fill="#222222">開いているWebサイト</text>
+  <text x="650" y="114" text-anchor="middle" font-size="13" fill="#555555">ページと一緒にトラッカーもブラウザへ届く</text>
+
+  <!-- 右下領域: 利用者からは見えない通信先 -->
+  <rect x="420" y="160" width="460" height="120" rx="12" fill="#fdf1ec" stroke="#d08a6a" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="650" y="184" text-anchor="middle" font-size="15" fill="#9a4f2e">利用者からは見えない通信先</text>
+  <rect x="445" y="198" width="410" height="70" rx="8" fill="#ffffff" stroke="#d08a6a" stroke-width="1.5"/>
+  <text x="650" y="226" text-anchor="middle" font-size="14" fill="#222222">外部の事業者（アクセス解析・広告など）</text>
+  <text x="650" y="250" text-anchor="middle" font-size="13" fill="#555555">記録した情報が、別の事業者へ送られる</text>
+
+  <!-- 上段のやり取り矢印（ブラウザ ⇄ Webサイト） -->
+  <line x1="254" y1="86" x2="441" y2="86" stroke="#2f5f86" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text x="345" y="78" text-anchor="middle" font-size="12" fill="#2f5f86">ページを開く</text>
+  <line x1="441" y1="112" x2="254" y2="112" stroke="#2f5f86" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text x="345" y="131" text-anchor="middle" font-size="12" fill="#2f5f86">ページと一緒に届く</text>
+
+  <!-- 下段の自動送信矢印（トラッカー → 外部の事業者） -->
+  <line x1="254" y1="228" x2="441" y2="228" stroke="#d08a6a" stroke-width="2" marker-end="url(#arrow-orange)"/>
+  <text x="345" y="218" text-anchor="middle" font-size="12" fill="#9a4f2e">裏側で自動送信</text>
+  <text x="345" y="246" text-anchor="middle" font-size="12" fill="#555555">URL・タイトルなど</text>
+</svg>
