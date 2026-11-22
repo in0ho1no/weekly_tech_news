@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="'Hiragino Sans','Yu Gothic UI','Meiryo','Noto Sans CJK JP',sans-serif">
+  <defs>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6366f1"/>
+    </marker>
+  </defs>
+  <rect width="760" height="400" fill="#ffffff"/>
+
+  <!-- 依頼 -->
+  <rect x="20" y="160" width="110" height="64" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="75" y="188" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">依頼</text>
+  <text x="75" y="208" text-anchor="middle" font-size="11" fill="#475569">人からの指示</text>
+  <line x1="130" y1="192" x2="166" y2="192" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowAccent)"/>
+
+  <!-- ハーネス -->
+  <rect x="170" y="30" width="420" height="324" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="380" y="56" text-anchor="middle" font-size="16" font-weight="bold" fill="#4338ca">ハーネス</text>
+  <text x="380" y="76" text-anchor="middle" font-size="12" fill="#4338ca">作業を回す仕組み（製品ごとに異なる）</text>
+
+  <!-- 4要素 -->
+  <rect x="190" y="96" width="180" height="56" rx="6" fill="#ffffff" stroke="#6366f1"/>
+  <text x="280" y="120" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">指示文</text>
+  <text x="280" y="139" text-anchor="middle" font-size="11" fill="#475569">最初にモデルへ渡す内容</text>
+
+  <rect x="390" y="96" width="180" height="56" rx="6" fill="#ffffff" stroke="#6366f1"/>
+  <text x="480" y="120" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">ツール</text>
+  <text x="480" y="139" text-anchor="middle" font-size="11" fill="#475569">使える道具とその説明</text>
+
+  <rect x="190" y="282" width="180" height="56" rx="6" fill="#ffffff" stroke="#6366f1"/>
+  <text x="280" y="306" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">コンテキストの扱い</text>
+  <text x="280" y="325" text-anchor="middle" font-size="11" fill="#475569">長くなったときの要約や整理</text>
+
+  <rect x="390" y="282" width="180" height="56" rx="6" fill="#ffffff" stroke="#6366f1"/>
+  <text x="480" y="306" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">やり直し方</text>
+  <text x="480" y="325" text-anchor="middle" font-size="11" fill="#475569">操作に失敗したときの対応</text>
+
+  <!-- モデル -->
+  <rect x="280" y="176" width="200" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="380" y="210" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">モデル</text>
+  <text x="380" y="232" text-anchor="middle" font-size="12" fill="#475569">渡された文章から続きを生成</text>
+
+  <!-- 外部 -->
+  <line x1="590" y1="192" x2="626" y2="192" stroke="#6366f1" stroke-width="2" marker-start="url(#arrowAccent)" marker-end="url(#arrowAccent)"/>
+  <rect x="630" y="150" width="110" height="84" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="685" y="180" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">ファイル</text>
+  <text x="685" y="198" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">コマンド</text>
+  <text x="685" y="220" text-anchor="middle" font-size="11" fill="#475569">読む・書く・実行</text>
+
+  <text x="380" y="385" text-anchor="middle" font-size="12" fill="#64748b">同じモデルでも、ハーネスが変われば受け取る指示や使える道具が変わる</text>
+</svg>
