@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="900" height="290" font-family="'Noto Sans JP','Meiryo','Hiragino Sans',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555555"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="290" fill="#ffffff"/>
+
+  <!-- 領域 -->
+  <rect x="15" y="20" width="520" height="250" rx="12" fill="#eef5fb" stroke="#7aa7cc" stroke-width="1.5"/>
+  <text x="275" y="48" text-anchor="middle" font-size="15" fill="#2f5f86">利用者の画面に見えている部分</text>
+
+  <rect x="550" y="20" width="335" height="250" rx="12" fill="#fdf1ec" stroke="#d08a6a" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="717" y="48" text-anchor="middle" font-size="15" fill="#9a4f2e">利用者からは見えない部分</text>
+
+  <!-- 箱 -->
+  <g font-size="14" fill="#222222" text-anchor="middle">
+    <rect x="30" y="95" width="140" height="80" rx="8" fill="#ffffff" stroke="#7aa7cc" stroke-width="1.5"/>
+    <text x="100" y="130">入力する</text>
+    <text x="100" y="152">（プロンプト）</text>
+
+    <rect x="205" y="95" width="140" height="80" rx="8" fill="#ffffff" stroke="#7aa7cc" stroke-width="1.5"/>
+    <text x="275" y="130">会話タイトルが</text>
+    <text x="275" y="152">自動で付く</text>
+
+    <rect x="380" y="95" width="140" height="80" rx="8" fill="#ffffff" stroke="#7aa7cc" stroke-width="1.5"/>
+    <text x="450" y="130">ブラウザの</text>
+    <text x="450" y="152">タブに表示</text>
+
+    <rect x="565" y="95" width="140" height="80" rx="8" fill="#ffffff" stroke="#d08a6a" stroke-width="1.5"/>
+    <text x="635" y="130">トラッカーが</text>
+    <text x="635" y="152">タイトルを読む</text>
+
+    <rect x="735" y="95" width="140" height="80" rx="8" fill="#ffffff" stroke="#d08a6a" stroke-width="1.5"/>
+    <text x="805" y="130">外部の事業者へ</text>
+    <text x="805" y="152">送られる</text>
+  </g>
+
+  <!-- 矢印 -->
+  <g stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="172" y1="135" x2="202" y2="135"/>
+    <line x1="347" y1="135" x2="377" y2="135"/>
+    <line x1="522" y1="135" x2="562" y2="135"/>
+    <line x1="707" y1="135" x2="732" y2="135"/>
+  </g>
+
+  <!-- 例 -->
+  <g font-size="13" fill="#555555" text-anchor="middle">
+    <text x="100" y="205">例：京都で紅葉を</text>
+    <text x="100" y="224">見る旅行の相談</text>
+    <text x="275" y="205">例：「京都の</text>
+    <text x="275" y="224">紅葉旅行プラン」</text>
+    <text x="450" y="205">ページのタイトル</text>
+    <text x="450" y="224">にもなる</text>
+    <text x="635" y="205">ページのタイトルを</text>
+    <text x="635" y="224">読む通常の機能</text>
+    <text x="805" y="205">アクセス解析や</text>
+    <text x="805" y="224">広告の事業者</text>
+  </g>
+</svg>

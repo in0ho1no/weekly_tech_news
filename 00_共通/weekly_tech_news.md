@@ -239,6 +239,16 @@ export_on_save:
 - ステータス: 共有済み
 - 共有日: 2026/09/14
 
+### ほめられても、けなされても
+
+- 元記事: -
+- 検討日: 26/09/13
+- ステータス: 別経路で共有済み
+- 共有日: -
+- メモ: AIの肯定で自己肯定感は上がるが、正確性と引き換えになる場合がある。
+  AIはツールであり、使う人を評価する人格を持たない。上辺の肯定に意味はなく、誤りを指摘されてもへこむ必要はない、という着地。
+  「強い言葉で詰めることが使う人の振る舞いを変えていく」という論点も扱いたいが、一次ソースが未取得。取れなければその節は落とす。
+
 ### AIさん、裏取りしてる？
 
 - 元記事:
@@ -460,17 +470,84 @@ export_on_save:
 - 共有日: 未共有
 - 没理由: 10/05「答えるAIから、任されるAIへ」と近い。
 
-### ほめられても、けなされても
+### 入力した言葉は、見えない経路でも外へ出る
 
 - 元記事:
-  - 未定（一次ソース要調査）
-- 検討日: 26/09/13
+  - <https://arxiv.org/abs/2610.37467>
+  - <https://www.itmedia.co.jp/news/article/2611/17/2000003241/>
+- 検討日: 26/11/21
+- ステータス: 共有済み
+- 共有日: 2026/11/23
+
+### 同じモデルでも包む仕組みで変わる
+
+- 元記事:
+  - <https://harnesstax.github.io/>
+  - <https://github.blog/ai-and-ml/github-copilot/evaluating-performance-and-efficiency-of-the-github-copilot-agentic-harness-across-models-and-tasks/>
+  - <https://openai.com/index/trustworthy-third-party-evaluations-foundations/>
+- 関連記事:
+  - <https://code.visualstudio.com/blogs/2026/11/18/copilot-harness>
+  - <https://github.blog/changelog/2026-07-09-openais-gpt-5-6-sol-terra-and-luna-are-now-available-in-github-copilot>
+  - <https://kiro.dev/docs/models/available-models/>
+- 検討日: 26/11/21
+- ステータス: 共有済み
+- 共有日: 2026/11/23
+
+### 好みと影響は必ずしも一致しない
+
+- 元記事:
+  - <https://doi.org/10.1177/01461672261506408>
+  - <https://www.eurekalert.org/news-releases/1153193>
+  - <https://gigazine.net/news/20261127-ai-doesnt-deter/>
+- 関連記事:
+  - <https://escholarship.org/uc/item/4pf8r983>
+  - <https://www.miragenews.com/dislike-of-ai-doesnt-deter-its-influence-1784031/>
+- 検討日: 26/11/28
+- ステータス: 共有済み
+- 共有日: 2026/11/30
+
+### 初めて読むコードも、地図から入る
+
+- 元記事:
+  - <https://monoist.itmedia.co.jp/mn/articles/2611/25/news009.html>
+- 検討日: 26/11/28
+- ステータス: 共有済み
+- 共有日: 2026/11/30
+
+### 足立区の議会答弁AI
+
+- 元記事:
+  - <https://www.itmedia.co.jp/aiplus/article/2611/16/2000003196/>
+- 関連記事:
+  - <https://cloud.google.com/blog/ja/products/gcp/comprehensive-partnership-between-adachi-ward-and-google-cloud>
+- 検討日: 26/11/21
 - ステータス: 検討中
 - 共有日: 未共有
-- メモ: AIの肯定で自己肯定感は上がるが、正確性と引き換えになる場合がある。
-  AIはツールであり、使う人を評価する人格を持たない。上辺の肯定に意味はなく、誤りを指摘されてもへこむ必要はない、という着地。
-  「強い言葉で詰めることが使う人の振る舞いを変えていく」という論点も扱いたいが、一次ソースが未取得。取れなければその節は落とす。
-  26/09/14「AIはあなたに合わせてくる」と地続きのため、数週空ける。
+- メモ: 参照資料を最新に限る、確信がなければ答えない、AIはたたき台までで職員が確認、という基本を行政の業務でも踏襲している事例。  
+6/01「AIは物知りだけど、万能じゃない」と近い着地でもよい。「慎重さを実践できている現場」としての紹介はしない。  
+答弁AIの制約は取材記事のみで、一次ソースは協定締結の発表まで。いつでも扱える題材として保留。
+
+### AIを使ってできたことと、自分の実力
+
+- 元記事:
+  - <https://doi.org/10.1038/s41562-026-02566-6>
+  - <https://www.itmedia.co.jp/news/article/2611/25/2000003421/>
+- 検討日: 26/11/28
+- ステータス: 検討中
+- 共有日: 未共有
+- メモ: BCGのコンサルタント約500人の研究（Nature Human Behaviour）。AIを使うと未経験のデータサイエンス課題で成果を出せたが、AIなしでテストすると有意な差はなく、自分の能力を過大評価する傾向もあった。  
+  説教くさくなりやすいため見送り。扱うなら「だから自分で学べ」と締めない書き方が必要。
+
+### 旧版と出力を比べてから、書き換えを任せる
+
+- 元記事:
+  - <https://www.anthropic.com/research/migrating-api-to-rust>
+  - <https://gigazine.net/news/20261126-anthropic-claude-api-rust/>
+- 検討日: 26/11/28
+- ステータス: 検討中
+- 共有日: 未共有
+- メモ: AnthropicがMessages APIをClaudeでPythonからRustへ移植した事例。既存テストだけでは足りず、本番のPython版と出力を比べる仕組みを作り、ずれをエージェントに直させて人が承認した。  
+  AIにまとまった仕事を任せている人向けの内容で、扱うなら書き方に注意。
 
 ## その他雑メモ
 
