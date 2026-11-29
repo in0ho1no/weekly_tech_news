@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" font-family="'Noto Sans JP','Meiryo','Hiragino Sans',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555555"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="300" fill="#ffffff"/>
+
+  <!-- 箱 -->
+  <g font-size="14" fill="#222222" text-anchor="middle">
+    <rect x="20" y="40" width="180" height="90" rx="8" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <text x="110" y="78">好みを答える</text>
+    <text x="110" y="102" font-size="12" fill="#555555">人間とAIのどちらがよいか</text>
+
+    <rect x="245" y="40" width="180" height="90" rx="8" fill="#eef5fb" stroke="#7aa7cc" stroke-width="1.5"/>
+    <text x="335" y="78">最初の判断</text>
+    <text x="335" y="102" font-size="12" fill="#555555">投資先の情報を見て決める</text>
+
+    <rect x="470" y="40" width="180" height="90" rx="8" fill="#fdf1ec" stroke="#d08a6a" stroke-width="1.5"/>
+    <text x="560" y="78">助言を受ける</text>
+    <text x="560" y="102" font-size="12" fill="#555555">AIか人間（ランダム）</text>
+
+    <rect x="695" y="40" width="180" height="90" rx="8" fill="#eef5fb" stroke="#7aa7cc" stroke-width="1.5"/>
+    <text x="785" y="78">最終的な判断</text>
+    <text x="785" y="102" font-size="12" fill="#555555">見直して決める</text>
+  </g>
+
+  <!-- 矢印 -->
+  <g stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="202" y1="85" x2="242" y2="85"/>
+    <line x1="427" y1="85" x2="467" y2="85"/>
+    <line x1="652" y1="85" x2="692" y2="85"/>
+  </g>
+
+  <!-- 差の括弧 -->
+  <path d="M335,140 L335,170 L785,170 L785,140" fill="none" stroke="#2f5f86" stroke-width="2"/>
+  <line x1="560" y1="170" x2="560" y2="192" stroke="#2f5f86" stroke-width="2"/>
+  <rect x="400" y="195" width="320" height="44" rx="8" fill="#eef5fb" stroke="#7aa7cc" stroke-width="1.5"/>
+  <text x="560" y="223" text-anchor="middle" font-size="15" fill="#2f5f86">2つの判断の差 ＝ 助言による影響</text>
+
+  <!-- 注記 -->
+  <text x="450" y="275" text-anchor="middle" font-size="13" fill="#555555">判断は何度か繰り返し、選択の結果によって受け取るお金が増減する</text>
+</svg>
