@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="'Hiragino Sans','Yu Gothic UI','Meiryo','Noto Sans CJK JP',sans-serif">
+  <defs>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6366f1"/>
+    </marker>
+  </defs>
+  <rect width="760" height="360" fill="#ffffff"/>
+  <text x="190" y="36" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">ずれの出方</text>
+  <text x="575" y="36" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">確かめる先</text>
+
+  <!-- 行1 -->
+  <rect x="30" y="56" width="320" height="70" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="190" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">呼び出し構造</text>
+  <text x="190" y="106" text-anchor="middle" font-size="12" fill="#475569">入れ子が実際と違う</text>
+  <line x1="352" y1="91" x2="414" y2="91" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowAccent)"/>
+  <rect x="420" y="56" width="310" height="70" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="575" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="#4338ca">実際のコード</text>
+  <text x="575" y="106" text-anchor="middle" font-size="12" fill="#334155">定義へのジャンプ・参照の検索でたどる</text>
+
+  <!-- 行2 -->
+  <rect x="30" y="146" width="320" height="70" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="190" y="174" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">制約の判定</text>
+  <text x="190" y="196" text-anchor="middle" font-size="12" fill="#475569">「満たしていない」と誤って答える</text>
+  <line x1="352" y1="181" x2="414" y2="181" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowAccent)"/>
+  <rect x="420" y="146" width="310" height="70" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="575" y="174" text-anchor="middle" font-size="13" font-weight="bold" fill="#4338ca">データシート・仕様書</text>
+  <text x="575" y="196" text-anchor="middle" font-size="12" fill="#334155">該当箇所とコードの設定値を並べる</text>
+
+  <!-- 行3 -->
+  <rect x="30" y="236" width="320" height="70" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="190" y="264" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">実装箇所の探索</text>
+  <text x="190" y="286" text-anchor="middle" font-size="12" fill="#475569">実在するのに「実装されていない」と返る</text>
+  <line x1="352" y1="271" x2="414" y2="271" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowAccent)"/>
+  <rect x="420" y="236" width="310" height="70" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="575" y="264" text-anchor="middle" font-size="13" font-weight="bold" fill="#4338ca">聞き方を変えて再確認</text>
+  <text x="575" y="286" text-anchor="middle" font-size="12" fill="#334155">別の呼び方で探させ、自分でも検索する</text>
+
+  <text x="380" y="338" text-anchor="middle" font-size="12" fill="#475569">誤りは「惜しい」形で出るため、出方に応じて確かめる先を決めておく</text>
+</svg>
