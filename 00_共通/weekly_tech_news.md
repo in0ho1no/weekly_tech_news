@@ -514,29 +514,24 @@ export_on_save:
 - ステータス: 共有済み
 - 共有日: 2026/11/30
 
-### 足立区の議会答弁AI
+### 形にすることと、確かめることは別の仕事
 
 - 元記事:
-  - <https://www.itmedia.co.jp/aiplus/article/2611/16/2000003196/>
+  - <https://www.recruit.co.jp/newsroom/pressrelease/2026/1130_149565.html>
+  - <https://www.itmedia.co.jp/news/article/2612/01/2000003587/>
+- 検討日: 26/12/05
+- ステータス: 共有済み
+- 共有日: 2026/12/07
+
+### AIレビューの的外れは背景を育てて減らす
+
+- 元記事:
+  - <https://claude.dev/blog/solving-code-review-at-anthropic/>
 - 関連記事:
-  - <https://cloud.google.com/blog/ja/products/gcp/comprehensive-partnership-between-adachi-ward-and-google-cloud>
-- 検討日: 26/11/21
-- ステータス: 検討中
-- 共有日: 未共有
-- メモ: 参照資料を最新に限る、確信がなければ答えない、AIはたたき台までで職員が確認、という基本を行政の業務でも踏襲している事例。  
-6/01「AIは物知りだけど、万能じゃない」と近い着地でもよい。「慎重さを実践できている現場」としての紹介はしない。  
-答弁AIの制約は取材記事のみで、一次ソースは協定締結の発表まで。いつでも扱える題材として保留。
-
-### AIを使ってできたことと、自分の実力
-
-- 元記事:
-  - <https://doi.org/10.1038/s41562-026-02566-6>
-  - <https://www.itmedia.co.jp/news/article/2611/25/2000003421/>
-- 検討日: 26/11/28
-- ステータス: 検討中
-- 共有日: 未共有
-- メモ: BCGのコンサルタント約500人の研究（Nature Human Behaviour）。AIを使うと未経験のデータサイエンス課題で成果を出せたが、AIなしでテストすると有意な差はなく、自分の能力を過大評価する傾向もあった。  
-  説教くさくなりやすいため見送り。扱うなら「だから自分で学べ」と締めない書き方が必要。
+  - <https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news027.html>
+- 検討日: 26/12/05
+- ステータス: 共有済み
+- 共有日: 2026/12/07
 
 ### 旧版と出力を比べてから、書き換えを任せる
 
