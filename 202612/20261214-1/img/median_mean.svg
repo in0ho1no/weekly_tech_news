@@ -28,10 +28,10 @@
   <text x="143" y="50" font-size="16" fill="#2f5f86">中央値 0.33Wh</text>
   <text x="143" y="72" font-size="13" fill="#555555">半数の依頼はここより左</text>
 
-  <!-- 90%の位置 2.7Wh -->
+  <!-- 少ないほうから9割 2.7Wh -->
   <line x1="583" y1="150" x2="583" y2="250" stroke="#777777" stroke-width="2" stroke-dasharray="6 4"/>
-  <text x="573" y="164" text-anchor="end" font-size="16" fill="#555555">90%の位置 2.7Wh</text>
-  <text x="573" y="186" text-anchor="end" font-size="13" fill="#555555">9割の依頼はここより左</text>
+  <text x="573" y="164" text-anchor="end" font-size="16" fill="#555555">少ないほうから9割 2.7Wh</text>
+  <text x="573" y="186" text-anchor="end" font-size="13" fill="#555555">全依頼の9割はここより左</text>
 
   <!-- 平均 2.9Wh -->
   <line x1="621" y1="90" x2="621" y2="250" stroke="#9a4f2e" stroke-width="2"/>
