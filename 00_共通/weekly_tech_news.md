@@ -533,16 +533,26 @@ export_on_save:
 - ステータス: 共有済み
 - 共有日: 2026/12/07
 
-### 旧版と出力を比べてから、書き換えを任せる
+### AIへの質問1回で使う電気はどれくらい
+
+- 元記事:
+  - <https://openai.com/index/how-much-water-and-electricity-does-ai-use/>
+  - <https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/>
+- 検討日: 26/12/11
+- ステータス: 共有済み
+- 共有日: 2026/12/14
+
+### 書き換えを任せる前に、今の出力を残す
 
 - 元記事:
   - <https://www.anthropic.com/research/migrating-api-to-rust>
+  - <https://openai.com/ja-JP/index/low-resource-programming-languages/>
+- 関連記事:
   - <https://gigazine.net/news/20261126-anthropic-claude-api-rust/>
+  - <https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news026.html>
 - 検討日: 26/11/28
-- ステータス: 検討中
-- 共有日: 未共有
-- メモ: AnthropicがMessages APIをClaudeでPythonからRustへ移植した事例。既存テストだけでは足りず、本番のPython版と出力を比べる仕組みを作り、ずれをエージェントに直させて人が承認した。  
-  AIにまとまった仕事を任せている人向けの内容で、扱うなら書き方に注意。
+- ステータス: 共有済み
+- 共有日: 2026/12/14
 
 ## その他雑メモ
 
