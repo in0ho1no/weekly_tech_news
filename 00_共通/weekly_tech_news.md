@@ -554,15 +554,35 @@ export_on_save:
 - ステータス: 共有済み
 - 共有日: 2026/12/14
 
+### AI画像の日本語が読めるようになったのは
+
+- 元記事:
+  - <https://research.meta.ai/blog/muse-video2-and-image2>
+  - <https://openai.com/index/introducing-chatgpt-images-2-0/>
+  - <https://openai.com/index/introducing-4o-image-generation/>
+  - <https://cdn.openai.com/11998be9-5319-4302-bfbf-1167e093f1fb/Native_Image_Generation_System_Card.pdf>
+  - <https://dev.meta.ai/docs/muse-image>
+- 関連記事:
+  - <https://forest.watch.impress.co.jp/docs/news/2165483.html>
+  - <https://k-tai.watch.impress.co.jp/docs/news/2103621.html>
+- 検討日: 26/12/19
+- ステータス: 共有済み
+- 共有日: 2026/12/21
+
+### 同じ作業はツール化して使いまわす
+
+- 元記事:
+  - <https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/>
+  - <https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices>
+- 関連記事:
+  - <https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news013.html>
+- 検討日: 26/12/19
+- ステータス: 共有済み
+- 共有日: 2026/12/21
+
 ## その他雑メモ
 
 共有時に整理∪陳腐化したら消す
-
-クロコの安全な使い方
-<https://dev.classmethod.jp/articles/claude-code-security-basics/>
-
-クロコの資格
-<https://dev.classmethod.jp/articles/claude-certified-architect-foundations-passed/>
 
 大規模案件のSlackにAI社員3人を常駐させたら、2年目が参画1週間で設計根本に踏み込んだ
 <https://zenn.dev/nttdata_tech/articles/bf6b694144e55a>
@@ -579,32 +599,11 @@ export_on_save:
 持続可能なモブプロをガチで模索してみた
 <https://zenn.dev/lincwell_inc/articles/0b626c490e61b8>
 
-Vampireのようにエネルギーを吸い取るAI
-<https://steve-yegge.medium.com/the-ai-vampire-eda6e4f07163>
-
-AI妄信のリスク
-<https://x.com/iwashi86/status/2055599591626789303?s=20>
-
 MCPを利用するなら。
 <https://hackernoon.com/mcp-servers-are-a-supply-chain-you-have-not-inventoried-yet>
-
-スタックチャン開発とソフトウェアライセンスの落とし穴
-<https://karaage-empire-radio.pages.dev/episodes/90>
 
 AIを使いこなせる事は必須条件、その上で必要なのは人間として判断する能力
 <https://www.gizmodo.jp/article/what-the-world-needs-is-not-people-who-know-how-to-use-tools-but-people-who-know-why-those-tools-should-be-used/>
 
-認知的降伏に注意
-<https://www.gizmodo.jp/article/cognitive-surrender-is-a-new-and-useful-term-for-how-ai-melts-brains-pkz/>
-
 基礎知識は大事
 <https://x.com/kmizu/status/2055476476271878520?s=20>
-
-ダイハツ、自動車部品のキズ検査をAIで自動化　“人の目と感性”を代替
-<https://www.itmedia.co.jp/aiplus/article/2606/22/2000000115/>
-
-noteの2Q決算、AI活用で人件費率低下・営業益20倍超
-<https://www.itmedia.co.jp/news/articles/2607/08/news082.html>
-
-AIで生産性が3倍になった私たちが、チームを置き去りにした話(Phase 4候補。ボトムアップ環境では置き去り感を煽るため見送り)
-<https://zenn.dev/factory_dx_eng/articles/ai-productivity-team-divide>
