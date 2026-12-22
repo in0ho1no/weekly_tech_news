@@ -580,6 +580,17 @@ export_on_save:
 - ステータス: 共有済み
 - 共有日: 2026/12/21
 
+### 冬休み、大掃除の段取りを図にしてもらう？
+
+- 元記事:
+  - <https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/>
+  - <https://developer.mozilla.org/ja/docs/Web/SVG>
+- 関連記事:
+  - <https://gigazine.net/news/20261202-code-driven-ai-illustrations/>
+- 検討日: 26/12/06
+- ステータス: 共有済み
+- 共有日: 2026/12/25
+
 ## その他雑メモ
 
 共有時に整理∪陳腐化したら消す
